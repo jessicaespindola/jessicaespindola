@@ -27,6 +27,7 @@ Quality Engineer at SigmaMD 🐞💼
 <img src=https://img.shields.io/badge/-CTFLAT%20-%23525252.svg?style=flat>
 <img src=https://img.shields.io/badge/-CTALTAE%20-%23525252.svg?style=flat>
 <img src=https://img.shields.io/badge/-CTGENAI%20-%23525252.svg?style=flat>
+<img src=https://img.shields.io/badge/-CTALTM%20-%23525252.svg?style=flat>
 </p>
 
 ## Cursos de automação de testes:
